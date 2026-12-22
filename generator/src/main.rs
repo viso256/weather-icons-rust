@@ -136,7 +136,7 @@ fn generate_slint_components(components: &[(&str, std::collections::BTreeSet<cha
     for (name, characters) in components {
         let text = characters.iter().collect::<String>();
         output.push_str(&format!(
-            "export component {name} inherits Text {{\n    text: \"{text}\";\n    font-family: \"Weather Icons\";\n    font-size: 0px;\n}}\n\n"
+            "export component {name} inherits Text {{\n    text: \"{text}\";\n    font-family: \"Weather Icons\";\n    font-size: 0px;\n    visible: false;\n}}\n\n"
         ));
     }
     output
