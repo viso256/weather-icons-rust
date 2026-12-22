@@ -1,0 +1,15 @@
+[package]
+name = "weather-icons"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+yahoo = ["dep:phf"]
+forecast-io = ["dep:phf"]
+wu = ["dep:phf"]
+owm = ["dep:phf"]
+wmo = ["dep:phf"]
+
+[dependencies]
+phf = { version = "0.14.0", default-features = false, features = ["macros"], optional = true }
