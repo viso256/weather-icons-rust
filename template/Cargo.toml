@@ -1,0 +1,14 @@
+[package]
+name = "weather-icons"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = []
+yahoo = []
+forecast-io = []
+wu = []
+owm = []
+wmo = []
+
+[dependencies]

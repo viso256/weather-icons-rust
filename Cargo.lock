@@ -3,5 +3,9 @@
 version = 4
 
 [[package]]
-name = "weather-icons-rust"
+name = "weather-icons"
+version = "0.1.0"
+
+[[package]]
+name = "weather-icons-generator"
 version = "0.1.0"
